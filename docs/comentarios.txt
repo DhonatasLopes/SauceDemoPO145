@@ -1,0 +1,16 @@
+Abordagens:
+- Gracadores: Selenium IDE e Playwright Inspector/Codegen
+--> 1 arquivo: .spec.js 
+- Script Simples
+--> 1 arquivo: .spec.js
+- Script estruturado
+--> arquivo + N arquivos (funções uteis ou compartilhadas)
+- Script BDD/Gherkin
+--> 3 arquivos:
+  - negócio (criterio de aceitação): .feature
+  - steps (passos da automação):     .js
+  - hook (gatilho/configuração):     .js
+  --> Framework Cucumber
+- Script Page Objects/Page Factory
+  - mapeamento de paginas/telas: 1 arquivo para cada
+  - automação (unico ou BDD)
